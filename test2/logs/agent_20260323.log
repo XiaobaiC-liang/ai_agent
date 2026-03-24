@@ -1,0 +1,61 @@
+2026-03-23 10:58:22,781 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-23 10:58:22,782 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 帮我查询一下设备的参数信息
+2026-03-23 10:58:24,665 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-23 10:58:24,666 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人设备参数信息'}
+2026-03-23 10:58:29,479 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-23 10:58:31,211 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-23 10:58:31,211 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 扫地机器人关键参数包括：吸力建议≥3000Pa（地毯场景需≥4000Pa）；导航技术可选激光导航（精准、抗干扰）或视觉导航（性价比高，避免强光）；机身尺寸宽度和长度均≤35cm以提升灵活性；防水等级≥IPX4；支持地图编辑、故障自检、远程控制及多设备联动；部分机型具备清洁液自动配比功能，且需注意电机散热设计。
+2026-03-23 11:04:52,616 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-23 11:04:54,630 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 根据我的城市，天气，给出我应该买哪款或者什么类型的
+2026-03-23 11:05:08,452 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_location
+2026-03-23 11:05:08,453 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-23 11:05:08,454 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_location调用成功
+2026-03-23 11:05:08,489 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-23 11:05:08,489 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 合肥
+2026-03-23 11:05:16,242 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-03-23 11:05:16,242 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '合肥'}
+2026-03-23 11:05:16,244 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-03-23 11:05:16,794 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-23 11:05:16,795 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 城市合肥天气为晴天，气温26摄氏度，空气湿度50%，南风1级，AQI21，最近6小时降雨概率极低
+2026-03-23 11:05:22,391 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-23 11:05:22,391 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '合肥晴天湿度50%环境下扫地机器人选购建议'}
+2026-03-23 11:05:29,359 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-23 11:05:31,822 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-03-23 11:05:31,822 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 合肥晴天湿度50%环境下选购扫地机器人，建议优先考虑使用场景：若为独居小户型，选择轻便灵活机型；多口之家或有宠物则需强化吸力（≥3000Pa）和防缠绕功能。导航方面，激光导航定位精准、抗干扰强，适合复杂户型；视觉导航性价比高，但应避免强光环境使用。预算3000元内可选激光导航+旋转拖布的基础款，5000元以上可考虑带自动集尘和热风烘干功能的机型。同时参考真实用户评价，重点关注续航、避障和售后反馈，并在条件允许时现场试用以测试实际性能。
+2026-03-23 11:12:59,907 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-23 11:12:59,908 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 帮我生成一个专属的报表
+2026-03-23 11:13:06,133 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_id
+2026-03-23 11:13:06,133 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-23 11:13:06,134 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_id调用成功
+2026-03-23 11:13:06,191 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-23 11:13:06,192 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 1006
+2026-03-23 11:13:09,102 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-03-23 11:13:09,103 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-23 11:13:09,105 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-03-23 11:13:09,194 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-23 11:13:09,194 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 2025-03
+2026-03-23 11:13:15,906 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fill_context_for_report
+2026-03-23 11:13:15,906 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-23 11:13:15,908 - agent - INFO - middleware.py:24 - [tool monitor]工具fill_context_for_report调用成功
+2026-03-23 11:13:16,208 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-03-23 11:13:16,208 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-03-23 11:13:23,011 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fetch_external_data
+2026-03-23 11:13:23,011 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'user_id': '1006', 'month': '2025-03'}
+2026-03-23 11:13:23,016 - agent - INFO - middleware.py:24 - [tool monitor]工具fetch_external_data调用成功
+2026-03-23 11:13:24,328 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息。
+2026-03-23 11:13:24,328 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | {"特征": "150㎡别墅 | 儿童 | 多层", "效率": "跨楼层失败:2次/周\\n玩具避障率:78%", "耗材": "边刷更换:1次/季度\\n集尘袋消耗:1个/月", "对比": "机械臂配件已加装+跨楼层导航优化"}
+2026-03-23 11:13:27,282 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-23 11:13:27,282 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人多层别墅使用技巧和维护建议'}
+2026-03-23 11:13:34,739 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-23 11:13:36,873 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有11条消息。
+2026-03-23 11:13:36,874 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 多层别墅使用扫地机器人时，应为每层楼单独建图；更换楼层前，需清理机器人底部和传感器，并校准扫拖参数。日常维护包括：每次使用后清理尘盒、主刷、拖布及防撞条缝隙的毛发线头；每日用干软布擦拭机身外壳；每周清洁底部和避障传感器，防止灰尘遮挡或反光干扰建图；若阳台封闭，拖地后应及时开窗通风并清理轮组泥沙；长期使用中，注意根据地面材质（如水泥地、地毯）调整清扫策略，并定期检查配件磨损情况。
+2026-03-23 11:13:40,157 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-23 11:13:40,157 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人边刷和集尘袋更换周期及维护方法'}
+2026-03-23 11:13:45,022 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-23 11:13:46,880 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有13条消息。
+2026-03-23 11:13:46,880 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 边刷在刷毛长度小于1厘米时需立即更换，以确保边角清扫效果。集尘袋更换周期为：普通家庭每1-2个月更换一次，宠物家庭每半个月至1个月更换一次。维护方面，每次清扫后应清空尘盒；每周清理灰尘传感器和主刷（非防水款用干布擦拭）；每月拆解吸口组件清理内部杂物；自动集尘款机器人需每周清理集尘座出风口，并在更换集尘袋前关闭电源以防漏灰。
+2026-03-23 11:13:49,635 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-23 11:13:49,635 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人避障能力提升和玩具障碍处理方法'}
+2026-03-23 11:13:52,858 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-23 11:13:54,097 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有15条消息。
+2026-03-23 11:13:54,098 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 提升扫地机器人避障能力的方法包括：清理机身前方避障摄像头和传感器上的灰尘或水渍，确保防撞条回弹正常，在APP中开启“高级避障模式”并重新建图。对于玩具等轻小障碍物，建议将其收纳好，或在障碍物周围设置“虚拟墙”以避免碰撞。
