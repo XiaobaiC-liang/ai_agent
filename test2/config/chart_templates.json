@@ -1,0 +1,19 @@
+{
+  "templates": [
+    {
+      "id": "line_basic",
+      "chart_type": "折线图",
+      "aliases": ["折线图", "线图", "趋势图", "变化图", "line", "trend"]
+    },
+    {
+      "id": "bar_basic",
+      "chart_type": "柱状图",
+      "aliases": ["柱状图", "柱形图", "条形图", "bar", "histogram"]
+    },
+    {
+      "id": "area_basic",
+      "chart_type": "面积图",
+      "aliases": ["面积图", "area", "堆叠面积图", "填充趋势图"]
+    }
+  ]
+}

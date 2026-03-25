@@ -241,3 +241,108 @@
 2026-03-24 13:55:26,453 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有15条消息。
 2026-03-24 13:55:26,453 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 主刷中度磨损时，应每周拆解主刷滚刷仓，用软毛刷清理仓内灰尘和毛发；每次清扫后立即清理主刷上的毛发、线头，用剪刀剪断缠绕物，切勿强行拉扯；若主刷出现“打滑”，需检查滚刷胶条是否磨损，并及时清洁或更换。
 2026-03-24 13:55:26,454 - agent - INFO - middleware.py:51 - [report_prompt_switch,提示词切换成功]。
+2026-03-24 14:50:04,069 - agent - INFO - middleware.py:56 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-24 14:50:04,073 - agent - DEBUG - middleware.py:58 - [log_before_model]HumanMessage | 机器人开机无反应
+2026-03-24 14:50:07,991 - agent - INFO - middleware.py:29 - [tool monitor]执行工具：rag_summarize
+2026-03-24 14:50:07,992 - agent - INFO - middleware.py:32 - [tool monitor]传入参数keys：['query']
+2026-03-24 14:50:11,148 - agent - INFO - middleware.py:38 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 14:50:11,152 - agent - INFO - middleware.py:56 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-24 14:50:11,152 - agent - DEBUG - middleware.py:58 - [log_before_model]ToolMessage | 扫地机器人开机无反应时，应检查电源适配器是否插紧、电源线是否破损、电池是否安装到位；可尝试更换完好电源线、重新插拔电池，并确保充电座通电。若仍无反应，需联系售后检测主板。
+2026-03-24 14:55:50,014 - agent - INFO - middleware.py:56 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-24 14:55:50,016 - agent - DEBUG - middleware.py:58 - [log_before_model]HumanMessage | 开机后立即自动关机
+2026-03-24 14:55:52,407 - agent - INFO - middleware.py:29 - [tool monitor]执行工具：rag_summarize
+2026-03-24 14:55:52,407 - agent - INFO - middleware.py:32 - [tool monitor]传入参数keys：['query']
+2026-03-24 14:55:55,366 - agent - INFO - middleware.py:38 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 14:55:55,369 - agent - INFO - middleware.py:56 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-24 14:55:55,370 - agent - DEBUG - middleware.py:58 - [log_before_model]ToolMessage | 扫地机器人开机后立即自动关机的原因可能包括电池电量耗尽、机身过热或电池鼓包。解决方法为：先将电池充满电后重试，若因过热则移至通风处冷却，如发现电池鼓包应立即更换原装电池。
+2026-03-24 16:08:56,023 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-24 16:08:56,024 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 各业务领域不同年份数据变化情况.xlsx
+2026-03-24 16:32:47,784 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-24 16:32:47,785 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 生成柱子型图
+2026-03-24 16:33:04,369 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-24 16:33:04,370 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 柱状图
+2026-03-24 16:34:40,344 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-24 16:34:40,345 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 生成报表
+2026-03-24 16:34:44,467 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_id
+2026-03-24 16:34:44,467 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-24 16:34:44,468 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_id调用成功
+2026-03-24 16:34:44,528 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-24 16:34:44,529 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 1010
+2026-03-24 16:34:46,986 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-03-24 16:34:46,987 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-24 16:34:46,988 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-03-24 16:34:47,081 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-24 16:34:47,081 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 2025-12
+2026-03-24 16:34:57,000 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fill_context_for_report
+2026-03-24 16:34:57,001 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-24 16:34:57,002 - agent - INFO - middleware.py:24 - [tool monitor]工具fill_context_for_report调用成功
+2026-03-24 16:34:57,308 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-03-24 16:34:57,309 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-03-24 16:34:57,310 - agent - INFO - middleware.py:51 - [report_prompt_switch,提示词切换成功]。
+2026-03-24 16:34:59,831 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fetch_external_data
+2026-03-24 16:34:59,832 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'user_id': '1010', 'month': '2025-12'}
+2026-03-24 16:34:59,837 - agent - INFO - middleware.py:24 - [tool monitor]工具fetch_external_data调用成功
+2026-03-24 16:35:01,303 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息。
+2026-03-24 16:35:01,303 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | {"特征": "130㎡四居 | 三代同堂 | 通体砖", "效率": "覆盖率:90%\\n手动辅助清扫:0次/天\\n定时清扫使用率:90%", "耗材": "电池衰减:20%\\n边刷寿命:剩余15天", "对比": "大户型中操作便捷性优于同类20%"}
+2026-03-24 16:35:01,304 - agent - INFO - middleware.py:51 - [report_prompt_switch,提示词切换成功]。
+2026-03-24 16:35:06,854 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-24 16:35:06,855 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人电池衰减20%如何处理 边刷更换周期'}
+2026-03-24 16:35:11,377 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 16:35:12,047 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有11条消息。
+2026-03-24 16:35:12,047 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 电池衰减20%可尝试校准电池或更换电池；边刷若磨损过快，应清理地面尖锐杂物、使用原装边刷，并根据使用情况增加更换频率。
+2026-03-24 16:35:12,048 - agent - INFO - middleware.py:51 - [report_prompt_switch,提示词切换成功]。
+2026-03-24 16:35:15,058 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-24 16:35:15,059 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '大户型扫地机器人使用建议 通体砖地面清洁技巧'}
+2026-03-24 16:35:17,677 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 16:35:18,635 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有13条消息。
+2026-03-24 16:35:18,636 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 大户型建议采用分区清扫，若续航不足可启用断点续扫功能；通体砖地面（属水泥地/老旧地砖类）清扫后应及时清理机身底部和轮组的泥沙，防止配件磨损，并减少拖地频次以避免灰尘结块。
+2026-03-24 16:35:18,638 - agent - INFO - middleware.py:51 - [report_prompt_switch,提示词切换成功]。
+2026-03-24 16:40:30,031 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-24 16:40:30,032 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | APP为什么连不上机器人？
+2026-03-24 16:40:32,157 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-24 16:40:32,157 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': 'APP连接不上扫地机器人 原因 解决方法'}
+2026-03-24 16:40:36,574 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 16:40:38,621 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-24 16:40:38,622 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | APP连接不上扫地机器人的主要原因包括：手机与机器人未连接同一2.4G WiFi（不支持5G）、WiFi密码错误、机器人WiFi模块被遮挡或存在网络异常。解决方法为：确认连接同一2.4G WiFi并输入正确密码，清理充电座周围障碍物并将机器人放回充电座附近重启，重启路由器和机器人后在APP中重新添加或绑定设备；同时确保APP为最新版本，必要时更新APP或切换网络。
+2026-03-24 16:41:19,162 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-24 16:41:19,163 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 生成个人报表
+2026-03-24 16:41:23,372 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_id
+2026-03-24 16:41:23,373 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-24 16:41:23,374 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_id调用成功
+2026-03-24 16:41:23,431 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-24 16:41:23,431 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 1005
+2026-03-24 16:41:27,201 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-03-24 16:41:27,202 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-24 16:41:27,203 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-03-24 16:41:27,296 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-24 16:41:27,296 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 2025-07
+2026-03-24 16:41:32,033 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fill_context_for_report
+2026-03-24 16:41:32,033 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-24 16:41:32,034 - agent - INFO - middleware.py:24 - [tool monitor]工具fill_context_for_report调用成功
+2026-03-24 16:41:32,335 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-03-24 16:41:32,336 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-03-24 16:41:32,337 - agent - INFO - middleware.py:51 - [report_prompt_switch,提示词切换成功]。
+2026-03-24 16:41:35,101 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fetch_external_data
+2026-03-24 16:41:35,102 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'user_id': '1005', 'month': '2025-07'}
+2026-03-24 16:41:35,105 - agent - INFO - middleware.py:24 - [tool monitor]工具fetch_external_data调用成功
+2026-03-24 16:41:36,399 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息。
+2026-03-24 16:41:36,400 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | {"特征": "120㎡ | 老人 | 防滑砖", "效率": "手动操作占比:96%\\n定时清扫未使用（操作遗忘）", "耗材": "电池衰减:26%\\n水箱未激活", "对比": "需重新指导语音控制功能使用"}
+2026-03-24 16:41:36,402 - agent - INFO - middleware.py:51 - [report_prompt_switch,提示词切换成功]。
+2026-03-24 16:41:39,008 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-24 16:41:39,008 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人电池保养与维护建议'}
+2026-03-24 16:41:42,078 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 16:41:43,592 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有11条消息。
+2026-03-24 16:41:43,592 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 扫地机器人电池保养与维护建议包括：日常使用后将清扫模式调至“待机”以减少电量消耗；避免自行拆解机器人内部零件（如电池），故障时应联系官方售后；每月进行一次全面功能测试，确保回充等功能正常；同时注意定期清理机身、边刷及充电座，保持设备良好运行状态以间接保护电池性能。
+2026-03-24 16:41:43,593 - agent - INFO - middleware.py:51 - [report_prompt_switch,提示词切换成功]。
+2026-03-24 16:41:45,467 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-24 16:41:45,467 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人定时清扫功能使用指南'}
+2026-03-24 16:41:47,381 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 16:41:47,941 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有13条消息。
+2026-03-24 16:41:47,941 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 打开配套APP，进入【清扫设置】-【定时清扫】，选择清扫时间、区域和频次，保存后机器人将自动执行。
+2026-03-24 16:41:47,942 - agent - INFO - middleware.py:51 - [report_prompt_switch,提示词切换成功]。
+2026-03-24 16:41:53,502 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-24 16:41:53,503 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人语音控制功能使用方法'}
+2026-03-24 16:41:57,873 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 16:41:59,658 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有15条消息。
+2026-03-24 16:41:59,659 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 扫地机器人语音控制功能需先连接支持的语音助手（如小爱同学、天猫精灵、Google Assistant），可实现开始/暂停清扫、返回充电、切换模式等操作；部分机型支持在APP中设置自定义语音指令。若语音控制无反应，应检查机器人是否已正确连接语音助手、网络是否正常、设备是否重新绑定，并确保语音指令音量足够。
+2026-03-24 16:41:59,660 - agent - INFO - middleware.py:51 - [report_prompt_switch,提示词切换成功]。
